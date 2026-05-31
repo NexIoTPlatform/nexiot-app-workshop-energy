@@ -1,0 +1,161 @@
+{
+  "groups": [
+    {
+      "name": "yudao.nexiot.energy",
+      "type": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties"
+    },
+    {
+      "name": "yudao.nexiot.energy.influxdb",
+      "type": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$InfluxDb",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties"
+    },
+    {
+      "name": "yudao.nexiot.energy.iotdb",
+      "type": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$IoTDb",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties"
+    },
+    {
+      "name": "yudao.nexiot.energy.tdengine",
+      "type": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$Tdengine",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties"
+    },
+    {
+      "name": "yudao.nexiot.energy.timescaledb",
+      "type": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$TimescaleDb",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "yudao.nexiot.energy.default-storage-policy",
+      "type": "java.lang.String",
+      "description": "默认存储策略。",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties"
+    },
+    {
+      "name": "yudao.nexiot.energy.double-write-mysql",
+      "type": "java.lang.Boolean",
+      "description": "是否在使用其他时序库时双写 MySQL。",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "yudao.nexiot.energy.influxdb.bucket",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$InfluxDb",
+      "defaultValue": "nexiot_energy"
+    },
+    {
+      "name": "yudao.nexiot.energy.influxdb.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$InfluxDb",
+      "defaultValue": false
+    },
+    {
+      "name": "yudao.nexiot.energy.influxdb.org",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$InfluxDb",
+      "defaultValue": "nexiot"
+    },
+    {
+      "name": "yudao.nexiot.energy.influxdb.token",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$InfluxDb"
+    },
+    {
+      "name": "yudao.nexiot.energy.influxdb.url",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$InfluxDb",
+      "defaultValue": "http:\/\/127.0.0.1:8086"
+    },
+    {
+      "name": "yudao.nexiot.energy.iotdb.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$IoTDb",
+      "defaultValue": false
+    },
+    {
+      "name": "yudao.nexiot.energy.iotdb.host",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$IoTDb",
+      "defaultValue": "127.0.0.1"
+    },
+    {
+      "name": "yudao.nexiot.energy.iotdb.password",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$IoTDb",
+      "defaultValue": "root"
+    },
+    {
+      "name": "yudao.nexiot.energy.iotdb.port",
+      "type": "java.lang.Integer",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$IoTDb",
+      "defaultValue": 6667
+    },
+    {
+      "name": "yudao.nexiot.energy.iotdb.storage-group",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$IoTDb",
+      "defaultValue": "root.nexiot_energy"
+    },
+    {
+      "name": "yudao.nexiot.energy.iotdb.username",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$IoTDb",
+      "defaultValue": "root"
+    },
+    {
+      "name": "yudao.nexiot.energy.query-default-limit",
+      "type": "java.lang.Integer",
+      "description": "查询原始点位数据的默认条数限制。",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties",
+      "defaultValue": 500
+    },
+    {
+      "name": "yudao.nexiot.energy.tdengine.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$Tdengine",
+      "defaultValue": false
+    },
+    {
+      "name": "yudao.nexiot.energy.tdengine.jdbc-url",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$Tdengine"
+    },
+    {
+      "name": "yudao.nexiot.energy.tdengine.password",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$Tdengine",
+      "defaultValue": "taosdata"
+    },
+    {
+      "name": "yudao.nexiot.energy.tdengine.username",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$Tdengine",
+      "defaultValue": "root"
+    },
+    {
+      "name": "yudao.nexiot.energy.timescaledb.auto-init",
+      "type": "java.lang.Boolean",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$TimescaleDb",
+      "defaultValue": true
+    },
+    {
+      "name": "yudao.nexiot.energy.timescaledb.chunk-time-interval",
+      "type": "java.lang.String",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$TimescaleDb",
+      "defaultValue": "7 days"
+    },
+    {
+      "name": "yudao.nexiot.energy.timescaledb.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "cn.iocoder.yudao.module.nexiot.energy.framework.config.NexiotEnergyProperties$TimescaleDb",
+      "defaultValue": false
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}

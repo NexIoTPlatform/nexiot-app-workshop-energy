@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: cn.iocoder.yudao.module.nexiot.energy.service.aggregate.NexiotEnergyAggregateServiceTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.146 s -- in cn.iocoder.yudao.module.nexiot.energy.service.aggregate.NexiotEnergyAggregateServiceTest

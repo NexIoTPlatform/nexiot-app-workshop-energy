@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: cn.iocoder.yudao.module.nexiot.energy.service.ingest.NexiotEnergyDevicePropertyIngestListenerTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.182 s -- in cn.iocoder.yudao.module.nexiot.energy.service.ingest.NexiotEnergyDevicePropertyIngestListenerTest

@@ -1,0 +1,40 @@
+package cn.iocoder.yudao.module.nexiot.energy.dal.dataobject.aggregate;
+
+import cn.iocoder.yudao.framework.tenant.core.db.TenantBaseDO;
+import com.baomidou.mybatisplus.annotation.KeySequence;
+import com.baomidou.mybatisplus.annotation.TableId;
+import com.baomidou.mybatisplus.annotation.TableName;
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+import lombok.NoArgsConstructor;
+
+/**
+ * 能源表计日聚合 DO。
+ */
+@TableName("nexiot_energy_meter_day")
+@KeySequence("nexiot_energy_meter_day_seq")
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+@EqualsAndHashCode(callSuper = true)
+public class EnergyMeterDayDO extends TenantBaseDO {
+
+    @TableId
+    private Long id;
+
+    private Long meterId;
+    private LocalDate statDate;
+    private String energyType;
+    private BigDecimal usageValue;
+    private BigDecimal costValue;
+    private BigDecimal carbonValue;
+    private BigDecimal peakValue;
+    private BigDecimal flatValue;
+    private BigDecimal valleyValue;
+    private Integer qualityStatus;
+}

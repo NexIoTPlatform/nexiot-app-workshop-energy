@@ -1,0 +1,10 @@
+cn/iocoder/yudao/module/nexiot/energy/service/bill/NexiotEnergyBillServiceTest.class
+cn/iocoder/yudao/module/nexiot/energy/service/allocation/NexiotEnergyAllocationServiceTest.class
+cn/iocoder/yudao/module/nexiot/energy/controller/admin/common/EnergyFlexibleLocalDateTimeDeserializerTest.class
+cn/iocoder/yudao/module/nexiot/energy/service/tariff/NexiotEnergyTariffPolicyServiceTest.class
+cn/iocoder/yudao/module/nexiot/energy/service/ingest/NexiotEnergyDevicePropertyIngestListenerTest.class
+cn/iocoder/yudao/module/nexiot/energy/service/meterpoint/NexiotEnergyMeterPointServiceTest.class
+cn/iocoder/yudao/module/nexiot/energy/service/tariffperiod/NexiotEnergyTariffPeriodServiceTest.class
+cn/iocoder/yudao/module/nexiot/energy/service/meter/NexiotEnergyMeterServiceTest.class
+cn/iocoder/yudao/module/nexiot/energy/service/aggregate/NexiotEnergyAggregateServiceTest.class
+cn/iocoder/yudao/module/nexiot/energy/service/holiday/NexiotEnergyHolidayServiceTest.class
